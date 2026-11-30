@@ -1,0 +1,15 @@
+{
+  "name": "helpdesk-demo-build",
+  "private": true,
+  "description": "Builds the static GitHub Pages demo (../docs) from the real server code",
+  "scripts": {
+    "build": "node build.js"
+  },
+  "devDependencies": {
+    "buffer": "^6.0.3",
+    "esbuild": "^0.28.2",
+    "js-sha256": "^1.1.0",
+    "pako": "^3.0.3",
+    "sql.js": "^1.17.0"
+  }
+}
