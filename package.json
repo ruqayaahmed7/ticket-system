@@ -1,0 +1,20 @@
+{
+  "name": "helpdesk",
+  "version": "1.0.0",
+  "description": "Helpdesk ticket system",
+  "main": "src/server.js",
+  "scripts": {
+    "start": "node --no-warnings src/server.js",
+    "backup": "node --no-warnings src/backup.js",
+    "demo": "node --no-warnings src/demo.js",
+    "demo:remove": "node --no-warnings src/demo.js remove",
+    "reset-admin": "node --no-warnings src/reset-admin.js"
+  },
+  "dependencies": {
+    "express": "^4.22.3"
+  },
+  "engines": {
+    "node": ">=22.13"
+  },
+  "private": true
+}
